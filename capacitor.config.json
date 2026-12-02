@@ -1,0 +1,6 @@
+{
+  "appId": "com.maliyar.app",
+  "appName": "مالی‌یار",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0e1220" }
+}
